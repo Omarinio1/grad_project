@@ -55,9 +55,6 @@ class _ReviewSubmitScreenState extends State<ReviewSubmitScreen> {
         case 'Clean':
           categoryId = 3;
           break;
-        case 'Other':
-          categoryId = 4;
-          break;
       }
 
       request.fields['category'] = categoryId.toString();

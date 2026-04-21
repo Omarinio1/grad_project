@@ -45,7 +45,7 @@ class _NewReportScreenState extends State<NewReportScreen> {
     _getCurrentLocation();
   }
 
-  final List<String> _reportTypes = ['Roads', 'Lights', 'Clean', 'Other'];
+  final List<String> _reportTypes = ['Roads', 'Lights', 'Clean'];
   final List<String> _priorities = ['Low', 'Intermediate', 'High'];
 
   bool _isLoading = false;
